@@ -38,7 +38,7 @@ MAINTAINERS.md          # notes for updating this clean release
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+pip install -e .
 ```
 
 For development tests:
@@ -128,3 +128,4 @@ cl_groups.json
 - Large embeddings, cached experiment outputs, and private LLM logs are intentionally excluded.
 - The optimizer is independent of any specific embedding model; provide your own embeddings as `.npy` files.
 - The LLM endpoint is configurable as long as it follows the OpenAI chat-completions format.
+- The repository is intentionally anonymous; avoid adding author names, private paths, or paper-review materials before the double-blind review period ends.

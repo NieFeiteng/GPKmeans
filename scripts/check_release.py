@@ -9,7 +9,7 @@ TEXT_SUFFIXES = {".py", ".md", ".txt", ".json", ".gitignore"}
 BANNED_PATTERNS = [
     re.compile(r"[\u4e00-\u9fff]"),
     re.compile(r"/data\d*/"),
-    re.compile(r"/home/"),
+    re.compile("/" + "home/"),
     re.compile(r"api[_-]?key\s*=\s*['\"][^'\"]+['\"]", re.IGNORECASE),
     re.compile(r"bearer\s+[A-Za-z0-9._-]{20,}", re.IGNORECASE),
 ]

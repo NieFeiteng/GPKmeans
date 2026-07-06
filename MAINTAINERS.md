@@ -35,6 +35,8 @@ Core files:
 - `tests/test_optimizer.py`
 - `README.md`
 - `requirements.txt`
+- `pyproject.toml`
+- `LICENSE`
 
 ## Do Not Add
 
